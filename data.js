@@ -8,6 +8,7 @@ window.PIMP_DATA={roster:[
 {number:'06',name:'David Dancy',role:'Perfect bowling form, Club 296, Sixth Man of the Year 2025',average:'198'},
 {number:'07',name:'Jay Noel',role:'Newest Pimp, General Superhero, Here to save the Pimps from themselves',average:'200'}],
 shame:[
+{title:'Awful Series',detail:'453 - Chris Grider - 10/19/2026',tag:'But Still Talking'},
 {title:'Lowest Score',detail:'67 - Rob Binney - 01/15/2024',tag:'Grown Man?'},
 {title:'Pins Falling the Wrong Way',detail:'Marc Logan - Most of 2023, 2024 and 2025',tag:'Tried Something New'},
 {title:'Falling and Striking',detail:'Dave Dancy - September 14, 2026 USBC sanctioned tournament - twice! Replicated occsionally in league',tag:'Gotta be the Shoes'}],
