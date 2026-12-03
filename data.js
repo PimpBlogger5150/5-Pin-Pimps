@@ -7,6 +7,14 @@ window.PIMP_DATA={roster:[
 {number:'05',name:'Paul Askeland',role:'Captain Pro Tem, obsessed, stats nerd, beer',average:'212'},
 {number:'06',name:'David Dancy',role:'Perfect bowling form, Club 296, Sixth Man of the Year 2025',average:'202'},
 {number:'07',name:'Jay Noel',role:'Newest Pimp, General Superhero, Here to save the Pimps from themselves',average:'200'}],
+records:[
+{name:'Chris Hall',highGame:'211',highGameDate:'11/13/2023',highSeries:'514',highSeriesDate:'3/2/2026'},
+{name:'Chris Grider',highGame:'241',highGameDate:'12/22/2025',highSeries:'588',highSeriesDate:'12/22/2025'},
+{name:'Marc Logan',highGame:'230',highGameDate:'10/6/2025',highSeries:'527',highSeriesDate:'2/10/2025'},
+{name:'Doug Hall',highGame:'221',highGameDate:'10/26/2026',highSeries:'527',highSeriesDate:'2/10/2025'},
+{name:'Paul Askeland',highgame:'268',highGameDate:'11/23/2026',highSeries:'764',highSeriesDate:'11/16/2026'},
+{name:'David Dancy',highGame:'296',highGameDate:'12/30/2024',highSeries:'735',highSeriesDate:'4/6/2026'},
+{name:'Jay Noel',highGame:'264',highGameDate:'10/5/2026',highSeries:'657',highSeriesDate:'10/5/2026'}],                  
 shame:[
 {title:'Awful Series',detail:'453 - Chris Grider - 10/19/2026',tag:'But Still Talking'},
 {title:'Lowest Score',detail:'67 - Rob Binney - 01/15/2024',tag:'Grown Man?'},
