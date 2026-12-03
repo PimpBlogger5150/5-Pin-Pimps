@@ -13,7 +13,7 @@ records:[
 {name:'Marc Logan',highGame:'230',highGameDate:'10/6/2025',highSeries:'527',highSeriesDate:'2/10/2025'},
 {name:'Doug Hall',highGame:'221',highGameDate:'10/26/2026',highSeries:'527',highSeriesDate:'2/10/2025'},
 {name:'Paul Askeland',highGame:'268',highGameDate:'11/23/2026',highSeries:'764',highSeriesDate:'11/16/2026'},
-{name:'David Dancy',highGame:'296',highGameDate:'12/30/2024',highSeries:'735',highSeriesDate:'4/6/2026'},
+{name:'Dave Dancy',highGame:'296',highGameDate:'12/30/2024',highSeries:'735',highSeriesDate:'4/6/2026'},
 {name:'Jay Noel',highGame:'264',highGameDate:'10/5/2026',highSeries:'657',highSeriesDate:'10/5/2026'}],                  
 shame:[
 {title:'Awful Series',detail:'453 - Chris Grider - 10/19/2026',tag:'But Still Talking'},
