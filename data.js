@@ -12,7 +12,7 @@ records:[
 {name:'Chris Grider',highGame:'241',highGameDate:'12/22/2025',highSeries:'588',highSeriesDate:'12/22/2025'},
 {name:'Marc Logan',highGame:'230',highGameDate:'10/6/2025',highSeries:'527',highSeriesDate:'2/10/2025'},
 {name:'Doug Hall',highGame:'221',highGameDate:'10/26/2026',highSeries:'527',highSeriesDate:'2/10/2025'},
-{name:'Paul Askeland',highgame:'268',highGameDate:'11/23/2026',highSeries:'764',highSeriesDate:'11/16/2026'},
+{name:'Paul Askeland',highGame:'268',highGameDate:'11/23/2026',highSeries:'764',highSeriesDate:'11/16/2026'},
 {name:'David Dancy',highGame:'296',highGameDate:'12/30/2024',highSeries:'735',highSeriesDate:'4/6/2026'},
 {name:'Jay Noel',highGame:'264',highGameDate:'10/5/2026',highSeries:'657',highSeriesDate:'10/5/2026'}],                  
 shame:[
