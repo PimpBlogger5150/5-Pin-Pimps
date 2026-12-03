@@ -1,7 +1,7 @@
 // Edit this file to customize the roster, shame board, gallery and standings.
 window.PIMP_DATA={roster:[
 {number:'01',name:'Chris Hall',role:'Captain / alleged strategist, OG Pimp',average:'142'},
-{number:'02',name:'Chris Grider',role:'Trash talking specialist, perpetually below league average',average:'171'},
+{number:'02',name:'Chris Grider',role:' Mr Brightside, Trash talking specialist, perpetually below league average',average:'171'},
 {number:'03',name:'Marc Logan',role:'Le Grande Tickler, The Most Interesting Man in the World',average:'146'},
 {number:'04',name:'Doug Hall',role:'Big brother of Chris Hall, Determined, Former Tickler',average:'164'},
 {number:'05',name:'Paul Askeland',role:'Captain Pro Tem, obsessed, stats nerd, beer',average:'212'},
