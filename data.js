@@ -1,11 +1,11 @@
 // Edit this file to customize the roster, shame board, gallery and standings.
 window.PIMP_DATA={roster:[
-{number:'01',name:'Chris Hall',role:'Captain / alleged strategist, OG Pimp',average:'142'},
+{number:'01',name:'Chris Hall',role:'Captain / alleged strategist, OG Pimp',average:'144'},
 {number:'02',name:'Chris Grider',role:' Mr Brightside, Trash talking specialist, perpetually below league average',average:'171'},
 {number:'03',name:'Marc Logan',role:'Le Grande Tickler, The Most Interesting Man in the World',average:'146'},
-{number:'04',name:'Doug Hall',role:'Big brother of Chris Hall, Determined, Former Tickler',average:'164'},
-{number:'05',name:'Paul Askeland',role:'Captain Pro Tem, obsessed, stats nerd, beer',average:'212'},
-{number:'06',name:'David Dancy',role:'Perfect bowling form, Club 296, Sixth Man of the Year 2025',average:'202'},
+{number:'04',name:'Doug Hall',role:'Big brother of Chris Hall, Determined, Former Tickler',average:'163'},
+{number:'05',name:'Paul Askeland',role:'Captain Pro Tem, obsessed, stats nerd, beer',average:'210'},
+{number:'06',name:'David Dancy',role:'Perfect bowling form, Club 296, Sixth Man of the Year 2025',average:'204'},
 {number:'07',name:'Jay Noel',role:'Newest Pimp, General Superhero, Here to save the Pimps from themselves',average:'200'}],
 records:[
 {name:'Chris Hall',highGame:'211',highGameDate:'11/13/2023',highSeries:'514',highSeriesDate:'3/2/2026'},
