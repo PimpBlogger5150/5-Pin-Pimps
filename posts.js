@@ -1,5 +1,12 @@
 window.PIMP_POSTS = [
   {
+    "date": "December 16, 2026",
+    "category": "ANALysis",
+    "title": "THE FUTURE OF THE PIMPS",
+    "excerpt": "The Ghost of Pimps Past, Present and Future - an ANALysis of the original Pimps and comparison of 2023 Paul to the present and future Pimps",
+    "body": "Written by Dave Dancy\n\nPremise:\n\nOn this day in December 2023, Paul’s average was 162 - a solid #1 for the Pimps, 2023 \n\n2023 — >2026\n\nPaul   162 -> 210\nGrider. 139 - >172\nD Hall. 134 - >164\nM Logan 123 -> 146\nC Hall. 118 -> 143\n\n2023 Pimps 676\n2026 Pimps 835 w/o subs \n\nAvg bowler increase - 32 pins \n\nBased on Paul’s 3-yr progression, these are the Projected averages in 2029:\n\nPaul  235 - will grow but at slower pace with less room to grow - will lead the league in avg in 2029 and working on his 10th 300. HoF mentions\n\nGrider  218 - better than 2023 Paul already- must add 2 balls to aresenal and show up to practice but he can just look at 2023 Paul to see the potential by 2029. Will tease 700 \n\nD Hall  212 - biggest one year jump yet and already better than 2023 Paul - already converts the hard spares, just needs to get the easy ones - sky’s the limit - just surpasses 2026 Paul and expects 630 every week \n\nM Logan  180 (again) - the legend returns assuming he’s all stitched together by 2029. Huge jump in 2025 that can be replicated several times by '29 when he’s not in the hospital. Logan pushes toward 2024 Paul and 1988 Logan. \n\nC Hall   180 (higher if he quits volleyball) - Football will be over so more time to practice and he figures out how to keep the ball out of the gutter. Will also push 2024 Paul by 29 with further development by 2032.\n\nFinal thoughts:\n\nTeam 1000 will be an expectation every game\n\n1200 will be reached by 2029\n\nPimps will win the league \n\nKit won’t even be part of the conversation other than candy lady\n\n2026 Paul will be a solid #3 on the 2029 version of the original Pimps and 2023 Paul would sit at the bars with Binney on Monday night retired from the game as a solid #7"
+  },
+  {
     "date": "December 15, 2026",
     "category": "Editorial",
     "title": "Mr. Brightside's Editorial",
