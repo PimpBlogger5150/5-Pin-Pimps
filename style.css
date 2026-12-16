@@ -5,3 +5,6 @@
 .rec small{display:block;color:var(--cyan);font-size:9px;letter-spacing:2px}
 .rec b{display:block;font:900 40px/1 'Barlow Condensed';color:var(--pink);text-shadow:0 0 14px #ff38bd66;margin-top:6px}
 .rec span{display:block;font-size:10px;color:#81798b;margin-top:4px}
+#rent-free ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+#rent-free li{background:var(--panel);border:1px solid var(--line);padding:23px;font-size:13px;line-height:1.8;color:#aaa}
+#rent-free li strong{display:block;font:800 29px/1 'Barlow Condensed';color:var(--pink);text-transform:uppercase;margin-bottom:10px}
