@@ -52,4 +52,36 @@ document.querySelectorAll('#songs audio').forEach(audio => {
     fetch(url('hit')).then(r => r.json()).then(d => show(d.value)).catch(() => {});
   }, { once: true });
 });
+</script><script>
+document.querySelectorAll('#songs audio').forEach(audio => {
+  const key = 'like-' + audio.getAttribute('src').replace(/[^A-Za-z0-9_.-]/g, '-');
+  const url = action => `https://abacus.jasoncameron.dev/${action}/pimpblogger5150-5pinpimps/${key}`;
+  const btn = document.createElement('button');
+  btn.className = 'button';
+  btn.style.cssText = 'background:none;cursor:pointer;margin-top:10px';
+  audio.parentElement.append(btn);
+
+  let count = 0, liked = false;
+  try { liked = localStorage.getItem(key) === 'yes'; } catch (e) {}
+  const show = () => {
+    btn.textContent = `👍 ${count}`;
+    btn.disabled = liked;
+    btn.style.opacity = liked ? .6 : 1;
+  };
+  show();
+
+  fetch(url('get')).then(r => r.ok ? r.json() : { value: 0 })
+    .then(d => { count = d.value; show(); }).catch(() => {});
+
+  btn.onclick = () => {
+    liked = true; show();
+    fetch(url('hit')).then(r => { if (!r.ok) throw 0; return r.json(); })
+      .then(d => {
+        count = d.value;
+        try { localStorage.setItem(key, 'yes'); } catch (e) {}
+        show();
+      })
+      .catch(() => { liked = false; show(); });
+  };
+});
 </script></body></html>
