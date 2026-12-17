@@ -36,4 +36,20 @@
 <section id="gallery" class="dark"><div class="heading"><small>PROOF THAT WE WERE THERE</small><h2>THE <em>GALLERY.</em></h2></div><div id="gallery-list" class="cards"></div><p class="hint">Upload photos to an images folder and add their paths in data.js.</p></section>
 <section class="closer"><small>HAVE A STORY? A RECEIPT? A TERRIBLE FRAME?</small><h2>PUT IT ON<br><em>THE RECORD.</em></h2><a class="button limebtn" href="editor.html">OPEN THE POST EDITOR ↗</a></section>
 <footer>THE 5 PIN PIMPS · UNOFFICIAL BOWLING. OFFICIAL NONSENSE. <a href="#">BACK TO TOP ↑</a></footer>
-<script src="data.js"></script><script src="posts.js"></script><script src="app.js"></script></body></html>
+<script src="data.js"></script><script src="posts.js"></script><script src="app.js"></script><script>
+document.querySelectorAll('#songs audio').forEach(audio => {
+  const key = audio.getAttribute('src').replace(/[^A-Za-z0-9_.-]/g, '-');
+  const url = action => `https://abacus.jasoncameron.dev/${action}/pimpblogger5150-5pinpimps/${key}`;
+  const label = document.createElement('p');
+  label.className = 'meta';
+  audio.after(label);
+  const show = n => label.textContent = `▶ ${n} PLAYS`;
+
+  fetch(url('get')).then(r => r.ok ? r.json() : { value: 0 })
+    .then(d => show(d.value)).catch(() => {});
+
+  audio.addEventListener('play', () => {
+    fetch(url('hit')).then(r => r.json()).then(d => show(d.value)).catch(() => {});
+  }, { once: true });
+});
+</script></body></html>
