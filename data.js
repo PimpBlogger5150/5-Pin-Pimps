@@ -1,15 +1,15 @@
 // Edit this file to customize the roster, shame board, gallery and standings.
 window.PIMP_DATA={roster:[
 {number:'01',name:'Chris Hall',role:'Captain / alleged strategist, OG Pimp',average:'144'},
-{number:'02',name:'Chris Grider',role:' Mr Brightside, Trash talking specialist, perpetually below league average',average:'172'},
-{number:'03',name:'Marc Logan',role:'Le Grande Tickler, The Most Interesting Man in the World',average:'146'},
-{number:'04',name:'Doug Hall',role:'Big brother of Chris Hall, Determined, Former Tickler',average:'164'},
-{number:'05',name:'Paul Askeland',role:'Captain Pro Tem, obsessed, stats nerd, beer',average:'210'},
-{number:'06',name:'David Dancy',role:'Perfect bowling form, Club 296, Sixth Man of the Year 2025',average:'206'},
+{number:'02',name:'Chris Grider',role:' Mr Brightside, Trash talking specialist, perpetually below league average',average:'174'},
+{number:'03',name:'Marc Logan',role:'Le Grande Tickler, The Most Interesting Man in the World',average:'147'},
+{number:'04',name:'Doug Hall',role:'Big brother of Chris Hall, Determined, Former Tickler',average:'161'},
+{number:'05',name:'Paul Askeland',role:'Captain Pro Tem, obsessed, stats nerd, beer',average:'208'},
+{number:'06',name:'David Dancy',role:'Perfect bowling form, Club 296, Sixth Man of the Year 2025',average:'204'},
 {number:'07',name:'Jay Noel',role:'Newest Pimp, General Superhero, Here to save the Pimps from themselves',average:'200'}],
 records:[
 {name:'Chris Hall',highGame:'211',highGameDate:'11/13/2023',highSeries:'514',highSeriesDate:'3/2/2026'},
-{name:'Chris Grider',highGame:'241',highGameDate:'12/22/2025',highSeries:'588',highSeriesDate:'12/22/2025'},
+{name:'Chris Grider',highGame:'241',highGameDate:'12/22/2025',highSeries:'663',highSeriesDate:'12/28/2026'},
 {name:'Marc Logan',highGame:'230',highGameDate:'10/6/2025',highSeries:'527',highSeriesDate:'2/10/2025'},
 {name:'Doug Hall',highGame:'221',highGameDate:'10/26/2026',highSeries:'570',highSeriesDate:'11/23/2026'},
 {name:'Paul Askeland',highGame:'268',highGameDate:'11/23/2026',highSeries:'764',highSeriesDate:'11/16/2026'},
